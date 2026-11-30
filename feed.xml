@@ -3,243 +3,12 @@
     <title>AP Grayson</title>
     <link href="https://apgrayson.com/feed.xml" rel="self" />
     <link href="https://apgrayson.com" />
-    <updated>2026-11-30T14:02:44+00:00</updated>
+    <updated>2026-11-27T23:01:50+00:00</updated>
     <author>
         <name>Andy Grayson</name>
     </author>
     <id>https://apgrayson.com</id>
 
-    <entry>
-        <title>Rail travel project</title>
-        <author>
-            <name>Andy Grayson</name>
-        </author>
-        <link href="https://apgrayson.com/rail-travel-project-blog/"/>
-        <id>https://apgrayson.com/rail-travel-project-blog/</id>
-        <media:content url="https://apgrayson.com/media/posts/115/iceberg-annie-spratt-unsplash-500-crop-2.jpg" medium="image" />
-            <category term="travel"/>
-            <category term="blog"/>
-            <category term="articles"/>
-
-        <updated>2026-11-28T10:43:31+00:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://apgrayson.com/media/posts/115/iceberg-annie-spratt-unsplash-500-crop-2.jpg" alt="A " />
-                    <h4 class="align-center">Living life without a car</h4>
-<h5 class="align-center"><em>Published here</em></h5>
-
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://apgrayson.com/media/posts/115/iceberg-annie-spratt-unsplash-500-crop-2.jpg" class="type:primaryImage" alt="A " /></p>
-                <h4 class="align-center">Living life without a car</h4>
-<h5 class="align-center"><em>Published here</em></h5>
-
-<figure class="post__image post__image--center"><img loading="lazy" src="https://apgrayson.com/media/posts/115/st-pancras-20180517_190143-500.jpg" alt="St Pancras station" width="600" height="424" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://apgrayson.com/media/posts/115/responsive/st-pancras-20180517_190143-500-xs.jpg 300w ,https://apgrayson.com/media/posts/115/responsive/st-pancras-20180517_190143-500-sm.jpg 480w ,https://apgrayson.com/media/posts/115/responsive/st-pancras-20180517_190143-500-md.jpg 768w ,https://apgrayson.com/media/posts/115/responsive/st-pancras-20180517_190143-500-lg.jpg 1024w">
-<figcaption>St Pancras station</figcaption>
-</figure>
-<div id="block-6b6d1552d977784dc132" class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text">
-<div class="sqs-block-content">
-<div class="sqs-html-content" data-sqsp-text-block-content="">
-<p>Net railcard savings: <strong id="rail-stat">...</strong></p>
-<div class="cf-stats-wrap">
-<div class="cf-meta-bar">Tracking since <strong data-metric="start date/years elapsed" data-col="total">24/04/2023</strong> (<span data-metric="start date/years elapsed" data-col="annual">3.60</span> years elapsed)</div>
-<table class="cf-table">
-<thead>
-<tr>
-<th>Metric</th>
-<th>Total to Date</th>
-<th>Per Year</th>
-</tr>
-</thead>
-<tbody><!-- SECTION 1: DISTANCE & TIME -->
-<tr class="cf-section">
-<td colspan="3">Distance &amp; Travel Time</td>
-</tr>
-<tr>
-<td>Rail distance travelled (miles)</td>
-<td data-metric="rail miles travelled" data-col="total">26,525.8</td>
-<td data-metric="rail miles travelled" data-col="annual">7,362</td>
-</tr>
-<tr>
-<td>Equivalent driving distance (miles)</td>
-<td data-metric="equivalent car mileage" data-col="total">26,329.3</td>
-<td data-metric="equivalent car mileage" data-col="annual">7,308</td>
-</tr>
-<tr>
-<td>Time spent on trains</td>
-<td data-metric="duration of rail travel" data-col="total">23 days, 23 hrs, 25 mins</td>
-<td data-metric="duration of rail travel" data-col="annual">06 days, 15 hrs, 42 mins</td>
-</tr>
-<tr>
-<td>Equivalent time spent driving</td>
-<td data-metric="equivalent car duration" data-col="total">26 days, 03 hrs, 37 mins</td>
-<td data-metric="equivalent car duration" data-col="annual">07 days, 06 hrs, 11 mins</td>
-</tr>
-<!-- SECTION 2: CAR-FREE COSTS -->
-<tr class="cf-section">
-<td colspan="3">Actual Car-Free Costs</td>
-</tr>
-<tr>
-<td>Rail fares (net of Railcard &amp; Delay Repay)</td>
-<td data-metric="total rail fares" data-col="total">£5,677.38</td>
-<td data-metric="total rail fares" data-col="annual">£1,575.73</td>
-</tr>
-<tr>
-<td>Trams, buses, taxis &amp; occasional car hire</td>
-<td data-metric="total other transport costs" data-col="total">£1,017.17</td>
-<td data-metric="total other transport costs" data-col="annual">£282.31</td>
-</tr>
-<tr class="cf-highlight">
-<td>Total car-free transport spend</td>
-<td data-metric="total 'no car' living cost" data-col="total">£6,694.55</td>
-<td data-metric="total 'no car' living cost" data-col="annual">£1,858.04</td>
-</tr>
-<!-- SECTION 3: EQUIVALENT CAR COSTS -->
-<tr class="cf-section">
-<td colspan="3">Equivalent Car Ownership Benchmarks</td>
-</tr>
-<tr>
-<td>Petrol car — fuel &amp; running costs</td>
-<td data-metric="petrol car running costs" data-col="total">£5,796.36</td>
-<td data-metric="petrol car running costs" data-col="annual">£1,608.75</td>
-</tr>
-<tr>
-<td>Petrol car — depreciation, tax, insurance &amp; MOT</td>
-<td data-metric="petrol car standing costs" data-col="total">£8,467.08</td>
-<td data-metric="petrol car standing costs" data-col="annual">£2,350.00</td>
-</tr>
-<tr class="cf-highlight">
-<td>Petrol car — total cost</td>
-<td data-metric="petrol car total costs" data-col="total">£14,263.43</td>
-<td data-metric="petrol car total costs" data-col="annual">£3,958.75</td>
-</tr>
-<tr>
-<td>Hybrid car — fuel &amp; running costs</td>
-<td data-metric="hybrid car running costs" data-col="total">£4,709.30</td>
-<td data-metric="hybrid car running costs" data-col="annual">£1,307.04</td>
-</tr>
-<tr>
-<td>Hybrid car — depreciation, tax, insurance &amp; MOT</td>
-<td data-metric="hybrid car standing costs" data-col="total">£8,827.38</td>
-<td data-metric="hybrid car standing costs" data-col="annual">£2,450.00</td>
-</tr>
-<tr class="cf-highlight">
-<td>Hybrid car — total cost</td>
-<td data-metric="hybrid car total costs" data-col="total">£13,536.67</td>
-<td data-metric="hybrid car total costs" data-col="annual">£3,757.04</td>
-</tr>
-<!-- SECTION 4: NET FINANCIAL SAVINGS -->
-<tr class="cf-section">
-<td colspan="3">Net Financial Savings</td>
-</tr>
-<tr class="cf-highlight">
-<td>Saved vs. owning a petrol car</td>
-<td data-metric="total savings over petrol car" data-col="total">£7,568.88</td>
-<td data-metric="total savings over petrol car" data-col="annual">£2,100.71</td>
-</tr>
-<tr class="cf-highlight">
-<td>Saved vs. owning a hybrid car</td>
-<td data-metric="total savings over hybrid car" data-col="total">£6,842.12</td>
-<td data-metric="total savings over hybrid car" data-col="annual">£1,899.00</td>
-</tr>
-<!-- SECTION 5: HEALTH & CARBON -->
-<tr class="cf-section">
-<td colspan="3">Extra Walking &amp; Carbon Impact</td>
-</tr>
-<tr>
-<td>Extra walking distance (miles)</td>
-<td data-metric="extra walking miles" data-col="total">862.4</td>
-<td data-metric="extra walking miles" data-col="annual">239</td>
-</tr>
-<tr>
-<td>Extra time spent walking</td>
-<td data-metric="extra walking duration" data-col="total">08 days, 12 hrs, 52 mins</td>
-<td data-metric="extra walking duration" data-col="annual">02 days, 08 hrs, 52 mins</td>
-</tr>
-<tr>
-<td>Extra steps walked</td>
-<td data-metric="extra walking steps" data-col="total">1,518,662</td>
-<td data-metric="extra walking steps" data-col="annual">421,498</td>
-</tr>
-<tr class="cf-highlight">
-<td>CO₂ emissions saved vs. driving (tonnes)</td>
-<td data-metric="CO2 saved over car (tonnes)" data-col="total">7.09</td>
-<td data-metric="CO2 saved over car (tonnes)" data-col="annual">1.97</td>
-</tr>
-</tbody>
-</table>
-<!-- SEPARATE CALLOUT CARDS FOR INCLUDED RAIL DISCOUNTS -->
-<div class="cf-callout-grid">
-<div class="cf-callout">
-<div class="cf-callout-title">Delay Repay Compensation</div>
-<div class="cf-callout-value" data-metric="delay repay claims" data-col="total">£530.59</div>
-<div class="cf-callout-sub"><span data-metric="delay repay claims" data-col="annual">£147.26</span> per year</div>
-</div>
-<div class="cf-callout">
-<div class="cf-callout-title">Net Railcard Savings</div>
-<div class="cf-callout-value" data-metric="net railcard savings" data-col="total">£2,795.13</div>
-<div class="cf-callout-sub"><span data-metric="net railcard savings" data-col="annual">£775.77</span> per year</div>
-</div>
-</div>
-<p class="cf-footnote">*Delay Repay refunds and net Railcard discounts are already deducted from the rail fare totals above.</p>
-</div>
-<script>
-(function() {
-  const CSV_URL = 'https://docs.google.com/spreadsheets/d/e/2PACX-1vS9d7h5PijeD0Vz0Ks-dI7kwsavgomz7blBnRz1dpGDZCCuFzq1usms_ssB0zBPKJg5ezPUUFiBWsBX/pub?gid=1125644492&single=true&output=tsv';
-  if (!CSV_URL || CSV_URL.includes('PASTE_YOUR')) return;
-
-  function parseCsvLine(line) {
-    const cols = [];
-    let cur = '', inQuotes = false;
-    for (let i = 0; i < line.length; i++) {
-      const ch = line[i];
-      if (ch === '"' && line[i + 1] === '"') { cur += '"'; i++; }
-      else if (ch === '"') { inQuotes = !inQuotes; }
-      else if (ch === ',' && !inQuotes) { cols.push(cur); cur = ''; }
-      else { cur += ch; }
-    }
-    cols.push(cur);
-    return cols;
-  }
-
-  fetch(CSV_URL)
-    .then(res => res.text())
-    .then(text => {
-      const data = {};
-      text.trim().split(/\r?\n/).slice(1).forEach(line => {
-        const [label, total, annual] = parseCsvLine(line);
-        if (label) {
-          data[label.trim().toLowerCase()] = {
-            total: (total || '').trim(),
-            annual: (annual || '').trim()
-          };
-        }
-      });
-
-      document.querySelectorAll('[data-metric]').forEach(el => {
-        const key = el.dataset.metric.trim().toLowerCase();
-        const col = el.dataset.col || 'total';
-        if (data[key] && data[key][col] !== undefined && data[key][col] !== '') {
-          el.textContent = data[key][col];
-        }
-      });
-    })
-    .catch(err => console.error('Travel stats sync error:', err));
-})();
-</script>
-<h2>References</h2>
-<p> </p>
-<h5>Originally published as</h5>
-<p class="csl-bib-body">Grayson </p>
-<p> </p>
-</div>
-</div>
-</div>
-            ]]>
-        </content>
-    </entry>
     <entry>
         <title>Fairness in assessment</title>
         <author>
@@ -844,6 +613,68 @@ Banyard, P., &amp; Grayson, A. (2008). <em>Introducing Psychological Research</e
 </div>
 </div>
 <p> </p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Voice and science</title>
+        <author>
+            <name>Andy Grayson</name>
+        </author>
+        <link href="https://apgrayson.com/voice-and-science/"/>
+        <id>https://apgrayson.com/voice-and-science/</id>
+        <media:content url="https://apgrayson.com/media/posts/55/voice-microphone-Rene-Asmussen-500-2.jpg" medium="image" />
+            <category term="psychology"/>
+            <category term="inclusion"/>
+            <category term="autism"/>
+            <category term="articles"/>
+
+        <updated>2022-01-01T15:05:00+00:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://apgrayson.com/media/posts/55/voice-microphone-Rene-Asmussen-500-2.jpg" alt="A microphone" />
+                    <h4 class="align-center">One of the many reasons for listening to people</h4>
+<h5 class="align-center"><em>This post was published in <a href="https://www.hoddereducation.co.uk/subjects/psychology/products/16-18/psychology-review-emagazine-volume-27,-2021-22" target="_blank" rel="noopener">Psychology Review</a></em></h5>
+
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://apgrayson.com/media/posts/55/voice-microphone-Rene-Asmussen-500-2.jpg" class="type:primaryImage" alt="A microphone" /></p>
+                <h4 class="align-center">One of the many reasons for listening to people</h4>
+<h5 class="align-center"><em>This post was published in <a href="https://www.hoddereducation.co.uk/subjects/psychology/products/16-18/psychology-review-emagazine-volume-27,-2021-22" target="_blank"  class="extlink extlink-icon-1"  rel="noopener">Psychology Review</a></em></h5>
+
+<figure class="post__image post__image--center"><img loading="lazy" src="https://apgrayson.com/media/posts/55/voice-microphone-Rene-Asmussen-500.jpg" alt="A microphone" width="400" height="267" sizes="(max-width: 1024px) 100vw, 1024px" srcset="https://apgrayson.com/media/posts/55/responsive/voice-microphone-Rene-Asmussen-500-xs.jpg 300w ,https://apgrayson.com/media/posts/55/responsive/voice-microphone-Rene-Asmussen-500-sm.jpg 480w ,https://apgrayson.com/media/posts/55/responsive/voice-microphone-Rene-Asmussen-500-md.jpg 768w ,https://apgrayson.com/media/posts/55/responsive/voice-microphone-Rene-Asmussen-500-lg.jpg 1024w">
+<figcaption>Photo by <a href="https://www.pexels.com/@reneasmussen" target="_blank"  class="extlink extlink-icon-1"  rel="noopener"><strong>Rene Asmussen</strong></a> </figcaption>
+</figure>
+<div id="block-6b6d1552d977784dc132" class="sqs-block html-block sqs-block-html" data-block-type="2" data-sqsp-block="text">
+<div class="sqs-block-content">
+<div class="sqs-html-content" data-sqsp-text-block-content="">
+<p id="yui_3_17_2_1_1776607527844_623">Some individuals, by virtue of the marginalisation of the groups of which they are a member, do not have the same opportunities to be heard as others. People with developmental disabilities, for example, may not have the social capital that is required to 'pull their chair up to the top table', where all the real decisions are made. For those of us who see <em>inclusion</em> as the absolute endgame for psychology, this means that the 'giving of voice' is one important role for our work. Enabling otherwise disenfranchised people to be heard is a moral, ethical, and political imperative.</p>
+<p>One way of doing this in psychology is to undertake empirical work that centres on 'first-hand accounts'. By this, we mean the framing of research questions that aim to achieve understandings of lives 'from within', and which use methods that enable research participants (or, indeed, co-researchers) to express themselves with as much clarity and autonomy as possible.</p>
+<p>So far so good. It is hardly controversial to say that enabling people to be heard is a good and important thing. But I want to take this argument one step further. You see, the valuing of first-hand accounts is not only ethically, morally, and politically important. It is also <em>scientifically</em> important. And that is what this article is about.</p>
+<h2>The importance of accurate description</h2>
+<p>It is reasonable, is it not, to expect that before trying to explain something we get a good idea of what that something actually is. Take for example our planet. It is very difficult trying to explain its behaviour if we mistakenly understand it to be a flat disk. We end up making the wrong assumptions about its fundamental properties and creating distorted models of the solar system to try to account for the observations that we make. To build good explanatory models, we really need to start with good, accurate description.</p>
+<p>It so happens that psychology has never been terribly good at describing. Indeed, thorough, descriptive, observational enquiry is somewhat looked down on in our subject, in contrast to subject areas such as ethology. The introductory psychology research methods curriculum illustrates this. We tend to launch rather too quickly into experimentation, before first learning the basics of observation. And that makes little sense. An experiment is simply a specialised form of observation in which you observe (and record) the behaviour of research subjects while manipulating one or more independent variables in pursuit of causal explanations. Logically speaking, it would make sense to learn to observe and record first—learn to describe accurately—before moving on to the more specialist skill of manipulating variables. And one aspect of learning to observe involves understanding the different vantage points from which we can observe, and the different types of knowledge that can be gleaned from those vantage points.</p>
+<h2>The autism spectrum</h2>
+<p>Let’s take a look at the autism spectrum. If we examine the history of descriptions of autism, we find that in some fundamental respects they were wrong. Kanner (1943) gave one of the first and most influential accounts of autism. He identified a 'powerful desire for aloneness' (p. 249). I would assert that, by and large, this is misleading. The 'desire' bit, that is. It is one thing to observe a child, say, with autism, spending time alone, and even seeking out 'aloneness'. It's quite another thing to assert that this amounts to a desire. Let's pick this apart a little further.</p>
+<p>In recent years there has been much more attention paid to the role that sensory processing plays in the lives of those who are on the autism spectrum. In earlier scientific studies of autism, this aspect of the condition rarely figured, if at all. Now there is plenty of evidence to show that 'sensory sensitivities' are, in fact, a central feature of lives with autism (Robertson &amp; Baron-Cohen, 2017). So much so that this is now one of the core diagnostic criteria.</p>
+<p>What has all this got to do with first-hand accounts? Well, the point is that if we observe autism only from the vantage point of a third person—that is, with non-autistic researchers looking at autism 'from the outside in' as it were—we will never actually notice these sensory sensitivities. For decades expert academics and clinicians observed autism, and never realised the unusual sensory worlds of the people they were observing. Sensory sensitivities can be studied (observed) in all sorts of ways using specialist equipment once you know to look for them. The problem was that no one was looking for them!</p>
+<h2>Sensory sensitivities described from within</h2>
+<p>It was only when people with autism who were writing and talking about their autism 'from within' began to be heard, that the non-autistic world started to realise how significant these sensory sensitivities are (see for example Williams, 1996). People with autism talk about hyper-sensitivities to all types of sensory stimuli. One example is the way in which even relatively quiet sounds can be distracting, difficult to shut out, and even painful. They talk of experiencing difficulties in processing sensory inputs, and of how complex it can be to manage being in busy, noisy, vibrant environments.</p>
+<p>This description of autism from the first-hand accounts of people with autism sheds a different light on 'aloneness'. Perhaps the child who is sitting on their own in a classroom covering their ears is not 'desiring' aloneness. Maybe they would love not to be alone. Perhaps their way of being in that classroom has more to do with having to manage responses to the outside world by shutting out the busyness, the noise, the unpredictability of it all? Perhaps Kanner should have talked of an 'enforced aloneness'? Needless to say, setting out to achieve a scientific understanding of <em>enforced </em>aloneness is an entirely different proposition to setting out to achieve a scientific understanding of <em>desired</em> aloneness.</p>
+<h2>Conclusion</h2>
+<p>I am not attempting to describe autism in this short paper. Indeed, this paper is not really about autism. My aim, rather, is to present the logic of the argument that first-hand accounts are a necessary component of a scientific study of people, particularly in the case of those whose voices have tended, historically, to remain unheard. I have filled out that argument by showing that some aspects of the experience of living with autism can only sensibly come from people with autism themselves. Without such accounts the risk of misdescription is high. In science, if we misdescribe a thing in the first place, then all our subsequent work on explaining that thing will be grounded on a set of false premises. And that is rather like trying to understand astronomy on the basis of the nonsense spouted by flat-earthers.</p>
+</div>
+</div>
+</div>
+<hr>
+<h2>References</h2>
+<p>Kanner, L. (1943). Autistic disturbances of affective contact. <em>Nervous Child, 2</em>, 217–250.</p>
+<p>Robertson, C. E., &amp; Baron-Cohen, S. (2017). Sensory perception in autism. <em>Nature Reviews. Neuroscience, 11</em>, 671-684.</p>
+<p>Williams, D. (1996). <em>Autism: An inside out approach</em>. Jessica Kingsley.</p>
+<h5>Originally published as</h5>
+<p class="csl-bib-body"><span style="font-size: inherit;">Grayson, A. (2022). The importance of first-hand accounts in science. </span><i style="font-size: inherit;">Psychology Review</i><span style="font-size: inherit;">, </span><i style="font-size: inherit;">27</i><span style="font-size: inherit;">(3), 32–33.</span></p>
             ]]>
         </content>
     </entry>
